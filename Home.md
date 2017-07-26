@@ -8,5 +8,3 @@ The following figure illustrates the DICE FIT:
 ![DICE FIT GUI Diagram](https://github.com/dice-project/DICE-Fault-Injection-GUI/blob/master/Wiki/FIT%20Diagram.png)
   
 This project is part of the Horizon 2020 DICE project.
-DICE: http://www.dice-h2020.eu/
-Horizon 2020: http://ec.europa.eu/programmes/horizon2020/
