@@ -1,5 +1,3 @@
-The FIT GUI can be ran from a Java IDE such as Eclipse, packaged in to an executable, or exported as a WAR file and deployed on another virtual machine.
-
 The current available faults are:
 
 * Deployment fault: Causes fault in the FCO deployment
