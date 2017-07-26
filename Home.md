@@ -5,4 +5,4 @@ This tool provides a simple, yet effective way to generate faults and test the r
 The tool will only install the required tools for fault generation on the VMs when required, thus reducing overall dependencies. 
 
 The following figure illustrates the DICE FIT:
-![DICE FIT GUI Diagram]([[https://github.com/dice-project/DICE-Fault-Injection-GUI/blob/master/Wiki/FIT%20Diagram.png]])
+![DICE FIT GUI Diagram](https://github.com/dice-project/DICE-Fault-Injection-GUI/blob/master/Wiki/FIT%20Diagram.png)
