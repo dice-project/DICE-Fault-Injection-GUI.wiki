@@ -1,5 +1,13 @@
 The FIT GUI must be run on a server, either on a local machine or on a virtual machine. Servers such as [Apache Tomcat](https://tomcat.apache.org/) will host the GUI and then can be accessed from any web browser.
 
+**Requirements:**  
+Machine running FIT:  
+* Java 1.8  
+Target Virtual Machine running:  
+* Ubuntu or  
+* Centos (with set repo & wget)  
+
+
 **Run Within Eclipse**  
 Using [Apache Tomcat](https://tomcat.apache.org/) you can run the GUI from within Eclipse. You first need to install the server on your local machine, and then define a new server in Eclipse. Import the repository into Eclipse and it should be ready to run. 
 
