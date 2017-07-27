@@ -1,5 +1,5 @@
-The current available faults are:  
-* Deployment fault: Causes fault in the FCO deployment  
+**The current available faults are:  **
+* Deployment fault: Causes a fault in the FCO deployment  
 * Block VM access: Blocks the VM for any external access  
 * Stop Random VM: Stops a random VM from within the FCO cloud  
 * Stop a service: Stops a service running on a VM  
